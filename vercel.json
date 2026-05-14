@@ -1,0 +1,13 @@
+{
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/api/analyze", "destination": "/api/analyze" }
+  ],
+  "functions": {
+    "api/analyze.py": {
+      "runtime": "@vercel/python@4.0",
+      "maxDuration": 60
+    }
+  }
+}
